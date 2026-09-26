@@ -1,10 +1,3 @@
----
-type: guide
-title: Skill classification
-description: Rules for adding, naming, reclassifying, and preserving personal and vendor-backed skills.
-tags: [skills, maintenance, provenance]
----
-
 # Skill classification
 
 There are exactly three repository types: personal skills, original vendor skills, and customized vendor skills. Classification controls README placement and `update.py`; `setup.py` installs all discovered types uniformly.

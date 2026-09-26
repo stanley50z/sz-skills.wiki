@@ -1,10 +1,3 @@
----
-type: guide
-title: Quickstart
-description: Practical setup, update, verification, and safe maintenance guide for the sz-skills checkout.
-tags: [quickstart, setup, maintenance]
----
-
 # Quickstart
 
 This wiki explains the current `sz-skills` checkout. Start with [Home](Home), then route work through the [skill catalog](skill-catalog) and [skill classification](skill-classification).

@@ -1,10 +1,3 @@
----
-type: architecture
-title: Hooks and repository synchronization
-description: Hook registration, runtime events, browser-session safety behavior, notifications, and Git-driven resynchronization.
-tags: [hooks, plugins, operations]
----
-
 # Hooks and repository synchronization
 
 `setup.py` installs skills and also manages two kinds of automation: user-level Codex/Claude plugin hooks and repository Git hooks. Hook sources live under `hooks/`; do not edit the generated `.codex-hook-plugin` copy. Setup sequences hook-file synchronization, then plugin enablement, then Git-hook registration after skills and global instructions. Equal hook bytes are not rewritten and produce a zero-change synchronization count; stale managed files are removed.

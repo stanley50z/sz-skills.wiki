@@ -1,10 +1,3 @@
----
-type: workflow
-title: Vendor update workflow
-description: How update.py maps vendor skills to GitHub sources, synchronizes content, handles failures, and preserves customized skills.
-tags: [updates, vendors, github]
----
-
 # Vendor update workflow
 
 Run updates from the checkout only after synchronizing repository history. The documented operator sequence is:

@@ -1,10 +1,3 @@
----
-type: architecture
-title: Discovery and installation
-description: How setup.py discovers skills, removes retired entries, and installs links or copies into supported coding harnesses.
-tags: [installation, discovery, harnesses]
----
-
 # Discovery and installation
 
 [`setup.py`](https://github.com/stanley50z/sz-skills/blob/main/setup.py) treats each immediate child directory of `skills/` that contains `SKILL.md` as installable. `discover_skills()` sorts those names; it does not consult README classification or `UPSTREAM`. `main()` exits with status 1 and `No skills found.` when no qualifying directory exists, so a new skill must have its manifest before setup can install anything.

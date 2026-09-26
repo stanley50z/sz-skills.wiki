@@ -1,9 +1,3 @@
----
-type: navigation
-title: Wiki navigation
-description: Flat navigation for the sz-skills wiki.
----
-
 * [Home](Home)
 * [Quickstart](quickstart)
 * [Skill catalog](skill-catalog)

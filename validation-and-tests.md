@@ -1,10 +1,3 @@
----
-type: reference
-title: Validation and tests
-description: Focused test suites and narrow commands for validating classification, setup, global instructions, hooks, migrations, and skill content.
-tags: [testing, validation]
----
-
 # Validation and tests
 
 The repository uses Python `unittest` suites. Run the whole suite with `python -m unittest discover -s tests`, or prefer the narrowest file relevant to a change.

@@ -1,10 +1,3 @@
----
-type: architecture
-title: Global instructions
-description: How repository-managed AGENTS.md and CLAUDE.md guidance is installed, personalized, and consumed by supported harnesses.
-tags: [instructions, configuration, harnesses]
----
-
 # Global instructions
 
 `global/AGENTS.md` is the shared instruction source for Codex, Pi, and Opencode. `global/CLAUDE.md` is a short Claude-specific bridge that imports the Agents file. `setup.py` installs these at user scope:

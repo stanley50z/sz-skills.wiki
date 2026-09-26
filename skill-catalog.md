@@ -1,10 +1,3 @@
----
-type: reference
-title: Skill catalog and ownership
-description: Inventory of the repository's personal, vendor, and customized vendor skills, with the source of truth and lifecycle each uses.
-tags: [skills, ownership, catalog]
----
-
 # Skill catalog and ownership
 
 `README.md` is the human-facing catalog; `update.py` is the machine-facing vendor map; `setup.py` discovers installable directories independently by checking for `SKILL.md`.

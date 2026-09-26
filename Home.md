@@ -1,9 +1,3 @@
----
-type: reference
-title: sz-skills Wiki
-description: Source-grounded map of skill ownership, installation, vendor updates, shared instructions, hooks, and validation in sz-skills.
----
-
 # sz-skills Wiki
 
 This repository is a personal collection of coding-agent skills. Its authoritative runtime is the Python setup and update tooling plus the checked-in `skills/`, `global/`, `hooks/`, and `githooks/` trees—not the generated wiki.
